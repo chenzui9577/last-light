@@ -1,3 +1,8 @@
+// LAST LIGHT — Outfly the Sunset, entered in make.fun's flight game competition.
+// Thread glowing rings to buy back light while the sun sinks; nightfall ends the flight.
+// This entrypoint hands the game in: it copies game/ and screenshots/ to /output and
+// writes the dossier the judge reads. The game itself is hand-written canvas 2D in
+// game/src/main.js, zero dependencies, and plays offline from static files.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and

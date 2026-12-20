@@ -1,5 +1,9 @@
 # LAST LIGHT — Outfly the Sunset
 
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/chenzui9577/last-light/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/chenzui9577/last-light/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+
 The sun is going down. Every ring you thread buys back light.
 When the light runs out, the flight ends.
 
@@ -40,7 +44,6 @@ Hand-written canvas 2D, one script (`game/src/main.js`), zero dependencies.
 Layered ridge silhouettes, a sinking sun, stars that fade in as the light
 dies, and a hairline glass HUD with altitude, speed, heading and rings.
 
-Entered in make.fun's flight game competition:
-https://make.fun/c/best-flight-game-20261219-1200
+Entered in [make.fun's flight game competition](https://make.fun/bounty/best-flight-game-20261219-1200).
 
 MIT licensed.
